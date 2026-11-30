@@ -1,6 +1,6 @@
 {
-  "version": "0.7.1",
-  "published": "2026-11-26",
-  "notes": "Ctrl+Z undoes annotation edits; Contrast window can hide annotations",
-  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.7.1"
+  "version": "0.8.0",
+  "published": "2026-11-30",
+  "notes": "Guided steps list; tissue masks painted and trained in the viewer; registration uses the channels shown",
+  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.8.0"
 }
