@@ -1,6 +1,6 @@
 {
-  "version": "0.7.11",
-  "published": "2026-11-26",
-  "notes": "Check now finds a release made minutes ago",
-  "download": "https://github.com/illumiSonics/dataman_releases/releases/tag/v0.7.11"
+  "version": "0.9.0",
+  "published": "2026-12-11",
+  "notes": "Import page for scans, masks and annotations; signal stats for ratio-preserving normalization (status in Settings, re-measured on mask save); recipe quality filter improvements",
+  "download": "https://github.com/illumiSonics/dataman_releases/releases/tag/v0.9.0"
 }
