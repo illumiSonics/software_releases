@@ -1,6 +1,6 @@
 {
-  "version": "0.8.0",
-  "published": "2026-11-30",
-  "notes": "Guided steps list; tissue masks painted and trained in the viewer; registration uses the channels shown",
-  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.8.0"
+  "version": "0.8.1",
+  "published": "2026-12-15",
+  "notes": "Dark mode: choose Auto / Light / Dark in Settings or with the header button",
+  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.8.1"
 }
