@@ -1,6 +1,6 @@
 {
-  "version": "0.11.0",
+  "version": "0.11.1",
   "published": "2026-12-15",
-  "notes": "New Supersets page: build one training recipe from several datasets",
-  "download": "https://github.com/illumiSonics/dataman_releases/releases/tag/v0.11.0"
+  "notes": "Slide view: min and max contrast sliders for each channel (default 1st and 99th percentile)",
+  "download": "https://github.com/illumiSonics/dataman_releases/releases/tag/v0.11.1"
 }
