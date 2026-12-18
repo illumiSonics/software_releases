@@ -1,6 +1,6 @@
 {
-  "version": "0.8.2",
+  "version": "0.8.3",
   "published": "2026-12-18",
-  "notes": "Buttons now show when they are pressed",
-  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.8.2"
+  "notes": "Masking and manual alignment start with landmarks and annotations hidden; moving slide shown before registration; new stage defaults; Back buttons",
+  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.8.3"
 }
