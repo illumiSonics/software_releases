@@ -1,6 +1,6 @@
 {
-  "version": "0.8.1",
-  "published": "2026-12-15",
-  "notes": "Dark mode: choose Auto / Light / Dark in Settings or with the header button",
-  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.8.1"
+  "version": "0.8.2",
+  "published": "2026-12-18",
+  "notes": "Buttons now show when they are pressed",
+  "download": "https://github.com/illumiSonics/slidereg_releases/releases/tag/v0.8.2"
 }
